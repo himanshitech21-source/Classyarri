@@ -1,0 +1,6 @@
+{
+  "name": "CLASSYARI",
+  "description": "CLASSYARI — Complete Education & Classroom Technology Solutions for Schools, Colleges, Universities, Coaching Institutes and Educators. Developed by Chingari Creation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
